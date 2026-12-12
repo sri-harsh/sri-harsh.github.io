@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sri Harsha TR</title>
+<meta name="claude:search" content="Personal portfolio of Sri Harsha TR, a data scientist in New York interested in consumer health product work. It tells the story of Tally, a self-built habit and food tracker, with tally marks and a before and after comparison, then work history and contact links.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+/* Plan: court green and ink. One column, the tally marks are the signature. */
+:root{--bg:#f3f6f3;--ink:#12231b;--muted:#53665c;--line:#c5d2ca;--court:#0d6a4c;--tint:#e1ede6;--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Instrument Sans',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1914;--ink:#e7efea;--muted:#9db1a6;--line:#2b4237;--court:#66d3a7;--tint:#14291f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1914;--ink:#e7efea;--muted:#9db1a6;--line:#2b4237;--court:#66d3a7;--tint:#14291f;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+main{max-width:760px;margin:0 auto;padding:0 20px 64px}h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0 0 14px}
+a{color:var(--court)}a:focus-visible{outline:2px solid var(--court);outline-offset:3px}p{margin:0 0 14px;max-width:65ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:22px 0;border-bottom:2px solid var(--court)}header strong{font:800 18px var(--display)}nav{display:flex;gap:18px}
+.hero{padding:56px 0 40px}.hero h1{font-size:clamp(40px,9vw,72px);font-weight:800;letter-spacing:-.02em}.hero p{font-size:20px}
+#marks{display:block;width:100%;height:auto;margin:28px 0 10px;color:var(--court)}.cap{font-size:14px;color:var(--muted)}
+</style>
+<header><strong>Sri Harsha TR</strong><nav><a href="#tally">Tally</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
+<section class="hero">
+<h1>I build small tools for problems I actually have.</h1>
+<p>I'm a data scientist in New York, interested in product work in consumer health and fitness.</p>
+<svg id="marks" viewBox="0 0 720 132" role="img" aria-label="194 tally marks, one for each day logged"></svg>
+<p class="cap">One mark per day: I logged 194 of 194 days in Tally, June 1 to December 11, 2026. Travel days are rough estimates.</p>
+</section>
+<style>
+section~section{border-top:1px solid var(--line);padding-top:44px;margin-top:8px}h2{font-size:34px;font-weight:800}h3{font-size:21px;font-weight:600;margin-top:32px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}.compare>div{border:1px solid var(--line);border-radius:6px;padding:18px}.compare .after{background:var(--tint);border:2px solid var(--court)}
+.compare b{display:block;font:800 clamp(28px,6vw,40px) var(--display);font-variant-numeric:tabular-nums;margin:6px 0}.compare span{display:block;font-size:14px;color:var(--muted)}
+ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:12px 0;border-bottom:1px solid var(--line)}
+@media (max-width:520px){.compare{grid-template-columns:1fr}}
+</style>
+<section id="tally">
+<h2>Tally: getting daily tracking out of the way</h2>
+<p>I wanted to get healthier, but keeping track wore me down. Habits went into Notion, then my food went into Excel again for macros, in slow apps that didn't work offline. Excel alone I dropped within weeks. The problem wasn't motivation. It was friction.</p>
+<p>So on May 31, 2026, I built a web app that lives on my home screen: habits and food in one place, a saved food library, a Today screen and Trends.</p>
+<div class="compare">
+<div><strong>Before: Notion and Excel</strong><b>20 to 30 min</b><span>a day, my estimate</span><span>162 of 174 days logged</span></div>
+<div class="after"><strong>After: Tally</strong><b>3 to 8 min</b><span>a day, Screen Time average</span><span>194 of 194 days logged</span></div>
+</div>
+<h3>Decisions I made</h3>
+<ul class="plain">
+<li><strong>Tag vegetables instead of ticking them.</strong> Logging a tagged food ticks the habit, so there is no second tap.</li>
+<li><strong>Keep goals in one place.</strong> Two places means two answers.</li>
+<li><strong>Stop averages at yesterday.</strong> A half-finished day drags them down.</li>
+<li><strong>Cut what goes unused.</strong> I deleted a reminders page and postponed new habits.</li>
+</ul>
+<h3>What didn't work</h3>
+<p>Easier tracking did not, on its own, get me to my health goal. A friends feature went unused. When I merged two goal settings, my water goal silently jumped from 2 to 3.5 L; I should have shown the conflict first. Tally has one user, me.</p>
+<h3>Under the hood</h3>
+<p>I moved 162 days (2,006 values) out of Notion without an export, and flagged the 30 values I couldn't recover instead of guessing them. I also fixed three metric definitions that were misreporting my progress. Built with JavaScript, Supabase and Gemini.</p>
+<h3>What I'm testing next</h3>
+<p>Weekends are my weak spot. Does seeing my week's numbers by Friday change my Saturday? I'll compare four weekends with it against the four before.</p>
+</section>
+<section>
+<h2>Also made: a family status page</h2>
+<p>A location-context page for my family, about 150 lines on Cloudflare Workers and KV. It drew more than 110,000 views and reached #1 on r/SideProject.</p>
+</section>
+<style>
+.job{display:grid;grid-template-columns:150px 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}.job time{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.job p{margin:0}
+@media (max-width:520px){.job{grid-template-columns:1fr}}
+</style>
+<section id="work">
+<h2>Work</h2>
+<div class="job"><time>Mar 2026 to now</time><p><strong>Data Scientist, Deutsche Bank.</strong> Models and rules for transaction monitoring on GCP.</p></div>
+<div class="job"><time>Jul 2023 to Mar 2026</time><p><strong>Data Scientist, SMBC Group.</strong> Surveillance models and ML pipelines on Azure and Databricks, including a fine-tuned Llama 3.1.</p></div>
+<div class="job"><time>Feb to May 2023</time><p><strong>Data Engineering Intern, Blade Urban Air Mobility.</strong> Anomaly detection and product dashboards.</p></div>
+<div class="job"><time>May to Aug 2022</time><p><strong>Cloud and ML Engineer, LOCOMeX.</strong> A document-reading pipeline on AWS Textract.</p></div>
+<div class="job"><time>Jun to Dec 2020</time><p><strong>Software Engineer, Anheuser-Busch InBev.</strong> Automation for financial transaction processing.</p></div>
+<p style="margin-top:18px">M.S. Computer Science, New York University. B.Tech Computer Science and Engineering, SRM University.</p>
+</section>
+<section id="contact">
+<h2>Say hello</h2>
+<p>Off the clock I play badminton (smashes and long rallies are the best part) and take photographs.</p>
+<p><a href="mailto:srireadsnl@gmail.com">srireadsnl@gmail.com</a><br><a href="https://linkedin.com/in/sriharshtr">linkedin.com/in/sriharshtr</a><br><a href="https://github.com/sri-harsh">github.com/sri-harsh</a></p>
+</section>
+</main>
+<script>
+(function(){var s=document.getElementById('marks'),h='';for(var i=0;i<194;i++){var g=Math.floor(i/5),k=i%5,x=(g%13)*55+6,y=Math.floor(g/13)*46+6;h+=k<4?'<path d="M'+(x+k*9)+' '+y+'v30"/>':'<path d="M'+(x-5)+' '+(y+24)+'L'+(x+32)+' '+(y+6)+'"/>';}s.innerHTML='<g stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none">'+h+'</g>';})();
+</script>
+</body>
+</html>
