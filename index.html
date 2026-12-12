@@ -3,47 +3,50 @@
 <head>
 <meta charset="utf-8">
 <title>Sri Harsha TR</title>
-<meta name="claude:search" content="Personal portfolio of Sri Harsha TR, a data scientist in New York interested in consumer health product work. It tells the story of Tally, a self-built habit and food tracker, with tally marks and a before and after comparison, then work history and contact links.">
+<meta name="claude:search" content="Personal portfolio of Sri Harsha TR, a data scientist in New York interested in consumer health product work. It tells the story of Tally, a self-built habit and food tracker, with fence-shaped tally marks and a before and after comparison, styled like the app, then work history and contact links.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Plus+Jakarta+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap">
 <style>
-/* Plan: court green and ink. One column, the tally marks are the signature. */
-:root{--bg:#f3f6f3;--ink:#12231b;--muted:#53665c;--line:#c5d2ca;--court:#0d6a4c;--tint:#e1ede6;--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Instrument Sans',system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1914;--ink:#e7efea;--muted:#9db1a6;--line:#2b4237;--court:#66d3a7;--tint:#14291f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d1914;--ink:#e7efea;--muted:#9db1a6;--line:#2b4237;--court:#66d3a7;--tint:#14291f;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
-main{max-width:760px;margin:0 auto;padding:0 20px 64px}h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0 0 14px}
-a{color:var(--court)}a:focus-visible{outline:2px solid var(--court);outline-offset:3px}p{margin:0 0 14px;max-width:65ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Tally's own theme: warm paper, rose accent, white cards, sketch doodles, fence tally marks */
+:root{--bg:#F6F3EF;--surface:#FFFFFF;--ink:#191411;--soft:#6A6058;--line:#EAE4DC;--accent:#E11D48;--accent-soft:#FFE8EC;--accent-ink:#BE123C;--mark-ink:#1C1917;--shadow:0 1px 2px rgba(74,54,38,.04),0 3px 10px rgba(74,54,38,.06);--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Plus Jakarta Sans",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141110;--surface:#231F1C;--ink:#F8F5F1;--soft:#C5BCB4;--line:#312B27;--accent:#F43F5E;--accent-soft:rgba(244,63,94,.17);--accent-ink:#FB7185;--mark-ink:#D6CDC3;--shadow:0 1px 3px rgba(0,0,0,.36),0 4px 14px rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141110;--surface:#231F1C;--ink:#F8F5F1;--soft:#C5BCB4;--line:#312B27;--accent:#F43F5E;--accent-soft:rgba(244,63,94,.17);--accent-ink:#FB7185;--mark-ink:#D6CDC3;--shadow:0 1px 3px rgba(0,0,0,.36),0 4px 14px rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+.sketchbg{position:fixed;inset:0;pointer-events:none;overflow:hidden}.sketchbg svg{position:absolute;stroke:#A8A29E;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none;opacity:.2}
+main{position:relative;max-width:680px;margin:0 auto;padding:0 16px 64px}h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0 0 14px}
+a{color:var(--accent-ink)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}p{margin:0 0 14px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:24px 2px 8px}.brand{display:flex;align-items:center;gap:9px;font:800 23px var(--display);letter-spacing:-.02em}.brand svg{width:28px;height:28px}
+nav{display:flex;gap:6px}nav a{font:700 11px var(--body);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;color:var(--soft);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.hero{padding:40px 2px 24px}.hero h1{font-size:clamp(36px,8vw,58px)}.hero>p{font-size:18px;color:var(--soft)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:22px;margin-top:16px}
+#marks{display:block;width:100%;height:auto;margin-bottom:12px}.cap{font:400 12px/1.6 var(--mono);color:var(--soft);margin:0}
+h2{font-size:27px}h3{font-size:19px;margin-top:28px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.compare>div{border:1px solid var(--line);border-radius:16px;padding:16px}.compare .after{background:var(--accent-soft);border-color:var(--accent)}
+.compare b{display:block;font:800 clamp(26px,6vw,34px) var(--display);letter-spacing:-.02em;margin:4px 0}.compare span{display:block;font:400 12px var(--mono);color:var(--soft)}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:11px 18px;margin-right:8px}.note{font-size:13px;color:var(--soft)}
+ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:12px 0;border-bottom:1px solid var(--line)}ul.plain li:last-child{border:0}
+.job{padding:12px 0;border-bottom:1px solid var(--line)}.job time{font:400 12px var(--mono);color:var(--soft)}.job p{margin:0}
+@media (max-width:520px){.compare{grid-template-columns:1fr}.card{padding:18px}}
 </style>
 </head>
 <body>
+<div class="sketchbg" aria-hidden="true"><svg viewBox="0 0 36 36" width="34" height="34" style="left:6%;top:4%;transform:rotate(-12deg)"><rect x="4" y="13" width="5" height="10" rx="1.5"/><rect x="27" y="13" width="5" height="10" rx="1.5"/><line x1="9" y1="18" x2="27" y2="18"/><rect x="1" y="15" width="3" height="6" rx="1"/><rect x="32" y="15" width="3" height="6" rx="1"/></svg><svg viewBox="0 0 32 32" width="28" height="28" style="left:78%;top:8%;transform:rotate(18deg)"><path d="M16 8c0-4 4-6 4-6s-1 3 0 4"/><path d="M16 8c-5 0-10 5-10 12s4 10 10 10 10-3 10-10S21 8 16 8z"/></svg><svg viewBox="0 0 28 32" width="26" height="26" style="left:42%;top:3%;transform:rotate(-5deg)"><path d="M14 3C14 3 4 14 4 21a10 10 0 0020 0C24 14 14 3 14 3z"/></svg><svg viewBox="0 0 32 32" width="30" height="30" style="left:88%;top:28%;transform:rotate(10deg)"><path d="M25 18a12 12 0 01-15-9 12 12 0 1015 9z"/></svg><svg viewBox="0 0 28 34" width="26" height="26" style="left:8%;top:32%;transform:rotate(-20deg)"><path d="M14 2c0 0-10 10-10 19a10 10 0 0020 0c0-5-3-8-5-10 0 4-2 6-5 6s-4-5 0-15z"/></svg><svg viewBox="0 0 34 30" width="30" height="30" style="left:72%;top:45%;transform:rotate(15deg)"><path d="M17 6C14 4 9 3 3 4v20c6-1 11 0 14 2"/><path d="M17 6c3-2 8-3 14-2v20c-6-1-11 0-14 2"/></svg><svg viewBox="0 0 32 30" width="24" height="24" style="left:22%;top:52%;transform:rotate(-8deg)"><path d="M16 28S2 20 2 11a7.5 7.5 0 0114-3.5A7.5 7.5 0 0130 11C30 20 16 28 16 28z"/></svg><svg viewBox="0 0 30 32" width="28" height="28" style="left:90%;top:58%;transform:rotate(22deg)"><path d="M6 28C6 28 4 12 18 4c14 2 8 18-2 22"/><path d="M6 28c6-8 14-14 18-18"/></svg><svg viewBox="0 0 30 36" width="32" height="32" style="left:5%;top:68%;transform:rotate(-15deg)"><circle cx="18" cy="5" r="3"/><path d="M10 14l5 1 4-5"/><path d="M8 22l7-7 4 5 5-3"/><path d="M15 15l-3 10-5 5"/><path d="M19 20l2 7 5 3"/></svg><svg viewBox="0 0 30 34" width="28" height="28" style="left:55%;top:18%;transform:rotate(12deg)"><path d="M15 34v-14"/><path d="M12 20l-3-5"/><path d="M18 20l3-5"/><circle cx="9" cy="11" r="5"/><circle cx="15" cy="7" r="5"/><circle cx="21" cy="11" r="5"/><circle cx="12" cy="14" r="4"/><circle cx="18" cy="14" r="4"/></svg><svg viewBox="0 0 34 32" width="30" height="30" style="left:35%;top:38%;transform:rotate(-18deg)"><line x1="17" y1="4" x2="17" y2="28"/><line x1="8" y1="28" x2="26" y2="28"/><line x1="5" y1="8" x2="29" y2="8"/><path d="M5 8l4 10h-8z"/><path d="M29 8l4 10h-8z"/><circle cx="17" cy="4" r="2"/></svg><svg viewBox="0 0 36 34" width="32" height="32" style="left:65%;top:65%;transform:rotate(8deg)"><circle cx="18" cy="5" r="3.5"/><path d="M18 9v10"/><path d="M8 17l10 2 10-2"/><path d="M12 30l6-11 6 11"/></svg><svg viewBox="0 0 36 36" width="30" height="30" style="left:80%;top:78%;transform:rotate(20deg)"><rect x="4" y="13" width="5" height="10" rx="1.5"/><rect x="27" y="13" width="5" height="10" rx="1.5"/><line x1="9" y1="18" x2="27" y2="18"/><rect x="1" y="15" width="3" height="6" rx="1"/><rect x="32" y="15" width="3" height="6" rx="1"/></svg><svg viewBox="0 0 28 32" width="24" height="24" style="left:25%;top:82%;transform:rotate(-10deg)"><path d="M14 3C14 3 4 14 4 21a10 10 0 0020 0C24 14 14 3 14 3z"/></svg><svg viewBox="0 0 28 34" width="24" height="24" style="left:50%;top:72%;transform:rotate(15deg)"><path d="M14 2c0 0-10 10-10 19a10 10 0 0020 0c0-5-3-8-5-10 0 4-2 6-5 6s-4-5 0-15z"/></svg><svg viewBox="0 0 32 32" width="26" height="26" style="left:12%;top:92%;transform:rotate(-22deg)"><path d="M16 8c0-4 4-6 4-6s-1 3 0 4"/><path d="M16 8c-5 0-10 5-10 12s4 10 10 10 10-3 10-10S21 8 16 8z"/></svg><svg viewBox="0 0 34 30" width="28" height="28" style="left:45%;top:90%;transform:rotate(8deg)"><path d="M17 6C14 4 9 3 3 4v20c6-1 11 0 14 2"/><path d="M17 6c3-2 8-3 14-2v20c-6-1-11 0-14 2"/></svg><svg viewBox="0 0 30 32" width="26" height="26" style="left:75%;top:92%;transform:rotate(-12deg)"><path d="M6 28C6 28 4 12 18 4c14 2 8 18-2 22"/><path d="M6 28c6-8 14-14 18-18"/></svg><svg viewBox="0 0 32 30" width="22" height="22" style="left:92%;top:42%;transform:rotate(18deg)"><path d="M16 28S2 20 2 11a7.5 7.5 0 0114-3.5A7.5 7.5 0 0130 11C30 20 16 28 16 28z"/></svg><svg viewBox="0 0 32 32" width="24" height="24" style="left:38%;top:58%;transform:rotate(-15deg)"><path d="M25 18a12 12 0 01-15-9 12 12 0 1015 9z"/></svg><svg viewBox="0 0 30 36" width="28" height="28" style="left:62%;top:35%;transform:rotate(10deg)"><circle cx="18" cy="5" r="3"/><path d="M10 14l5 1 4-5"/><path d="M8 22l7-7 4 5 5-3"/><path d="M15 15l-3 10-5 5"/><path d="M19 20l2 7 5 3"/></svg><svg viewBox="0 0 30 34" width="26" height="26" style="left:18%;top:18%;transform:rotate(-8deg)"><path d="M15 34v-14"/><path d="M12 20l-3-5"/><path d="M18 20l3-5"/><circle cx="9" cy="11" r="5"/><circle cx="15" cy="7" r="5"/><circle cx="21" cy="11" r="5"/><circle cx="12" cy="14" r="4"/><circle cx="18" cy="14" r="4"/></svg><svg viewBox="0 0 34 32" width="28" height="28" style="left:85%;top:12%;transform:rotate(15deg)"><line x1="17" y1="4" x2="17" y2="28"/><line x1="8" y1="28" x2="26" y2="28"/><line x1="5" y1="8" x2="29" y2="8"/><path d="M5 8l4 10h-8z"/><path d="M29 8l4 10h-8z"/><circle cx="17" cy="4" r="2"/></svg><svg viewBox="0 0 36 34" width="30" height="30" style="left:30%;top:70%;transform:rotate(-20deg)"><circle cx="18" cy="5" r="3.5"/><path d="M18 9v10"/><path d="M8 17l10 2 10-2"/><path d="M12 30l6-11 6 11"/></svg></div>
 <main>
-<style>
-header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:22px 0;border-bottom:2px solid var(--court)}header strong{font:800 18px var(--display)}nav{display:flex;gap:18px}
-.hero{padding:56px 0 40px}.hero h1{font-size:clamp(40px,9vw,72px);font-weight:800;letter-spacing:-.02em}.hero p{font-size:20px}
-#marks{display:block;width:100%;height:auto;margin:28px 0 10px;color:var(--court)}.cap{font-size:14px;color:var(--muted)}
-</style>
-<header><strong>Sri Harsha TR</strong><nav><a href="#tally">Tally</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
+<header><span class="brand"><svg class="mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><g><path fill="var(--accent)" opacity=".9" d="M6.20 27.5V10.6L7.90 7.4L9.60 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M6.55 26.60L9.25 25.50"/><path d="M6.55 25.35L9.25 24.25"/><path d="M6.55 24.10L9.25 23.00"/><path d="M6.55 22.85L9.25 21.75"/><path d="M6.55 21.60L9.25 20.50"/><path d="M6.55 20.35L9.25 19.25"/><path d="M6.55 19.10L9.25 18.00"/><path d="M6.55 17.85L9.25 16.75"/><path d="M6.55 16.60L9.25 15.50"/><path d="M6.55 15.35L9.25 14.25"/><path d="M6.55 14.10L9.25 13.00"/><path d="M6.55 12.85L9.25 11.75"/><path d="M6.55 11.60L9.25 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M6.13 28.19L6.11 10.47L8.00 7.41L9.52 10.71L9.71 27.52L6.28 27.56"/><path d="M6.18 27.94L6.29 10.69L7.70 7.48L9.59 10.79L9.74 27.33L6.21 27.69"/></g></g><g><path fill="var(--accent)" opacity=".9" d="M11.50 27.5V10.6L13.20 7.4L14.90 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M11.85 26.60L14.55 25.50"/><path d="M11.85 25.35L14.55 24.25"/><path d="M11.85 24.10L14.55 23.00"/><path d="M11.85 22.85L14.55 21.75"/><path d="M11.85 21.60L14.55 20.50"/><path d="M11.85 20.35L14.55 19.25"/><path d="M11.85 19.10L14.55 18.00"/><path d="M11.85 17.85L14.55 16.75"/><path d="M11.85 16.60L14.55 15.50"/><path d="M11.85 15.35L14.55 14.25"/><path d="M11.85 14.10L14.55 13.00"/><path d="M11.85 12.85L14.55 11.75"/><path d="M11.85 11.60L14.55 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M11.78 28.03L11.69 10.78L13.14 7.33L15.05 10.52L14.74 27.41L11.47 27.41"/><path d="M11.45 28.10L11.67 10.40L13.10 7.43L14.90 10.56L14.76 27.68L11.30 27.44"/></g></g><g><path fill="var(--accent)" opacity=".9" d="M16.80 27.5V10.6L18.50 7.4L20.20 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M17.15 26.60L19.85 25.50"/><path d="M17.15 25.35L19.85 24.25"/><path d="M17.15 24.10L19.85 23.00"/><path d="M17.15 22.85L19.85 21.75"/><path d="M17.15 21.60L19.85 20.50"/><path d="M17.15 20.35L19.85 19.25"/><path d="M17.15 19.10L19.85 18.00"/><path d="M17.15 17.85L19.85 16.75"/><path d="M17.15 16.60L19.85 15.50"/><path d="M17.15 15.35L19.85 14.25"/><path d="M17.15 14.10L19.85 13.00"/><path d="M17.15 12.85L19.85 11.75"/><path d="M17.15 11.60L19.85 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M17.08 28.19L16.81 10.45L18.46 7.30L20.14 10.57L20.12 27.51L16.85 27.38"/><path d="M16.71 28.16L16.86 10.66L18.51 7.40L20.29 10.80L20.15 27.59L16.69 27.54"/></g></g><g><path fill="var(--accent)" opacity=".9" d="M22.10 27.5V10.6L23.80 7.4L25.50 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M22.45 26.60L25.15 25.50"/><path d="M22.45 25.35L25.15 24.25"/><path d="M22.45 24.10L25.15 23.00"/><path d="M22.45 22.85L25.15 21.75"/><path d="M22.45 21.60L25.15 20.50"/><path d="M22.45 20.35L25.15 19.25"/><path d="M22.45 19.10L25.15 18.00"/><path d="M22.45 17.85L25.15 16.75"/><path d="M22.45 16.60L25.15 15.50"/><path d="M22.45 15.35L25.15 14.25"/><path d="M22.45 14.10L25.15 13.00"/><path d="M22.45 12.85L25.15 11.75"/><path d="M22.45 11.60L25.15 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M22.09 27.95L22.23 10.77L23.62 7.54L25.31 10.56L25.34 27.31L22.32 27.37"/><path d="M21.81 27.98L22.14 10.44L23.99 7.57L25.68 10.77L25.68 27.62L22.00 27.28"/></g></g><g fill="none" stroke="var(--mark-ink)" stroke-linecap="round"><path d="M5.80 27.70Q16.15 19.30 25.90 10.30" stroke-width="0.6" opacity=".9"/><path d="M6.40 27.20Q15.65 18.75 25.40 10.85" stroke-width="0.4" opacity=".6"/></g></svg>Sri Harsha TR</span><nav><a href="#tally">Tally</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
 <section class="hero">
 <h1>I build small tools for problems I actually have.</h1>
 <p>I'm a data scientist in New York, interested in product work in consumer health and fitness.</p>
-<svg id="marks" viewBox="0 0 720 132" role="img" aria-label="194 tally marks, one for each day logged"></svg>
-<p class="cap">One mark per day: I logged 194 of 194 days in Tally, June 1 to December 11, 2026. Travel days are rough estimates.</p>
+<div class="card"><svg id="marks" viewBox="0 0 720 132" role="img" aria-label="194 tally marks, one for each day logged"></svg>
+<p class="cap">One mark per day: I logged 194 of 194 days in Tally, June 1 to December 11, 2026. Travel days are rough estimates.</p></div>
 </section>
-<style>
-section~section{border-top:1px solid var(--line);padding-top:44px;margin-top:8px}h2{font-size:34px;font-weight:800}h3{font-size:21px;font-weight:600;margin-top:32px}
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}.compare>div{border:1px solid var(--line);border-radius:6px;padding:18px}.compare .after{background:var(--tint);border:2px solid var(--court)}
-.compare b{display:block;font:800 clamp(28px,6vw,40px) var(--display);font-variant-numeric:tabular-nums;margin:6px 0}.compare span{display:block;font-size:14px;color:var(--muted)}
-ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:12px 0;border-bottom:1px solid var(--line)}
-@media (max-width:520px){.compare{grid-template-columns:1fr}}
-</style>
-<section id="tally">
+<section class="card" id="tally">
 <h2>Tally: getting daily tracking out of the way</h2>
 <p>I wanted to get healthier, but keeping track wore me down. Habits went into Notion, then my food went into Excel again for macros, in slow apps that didn't work offline. Excel alone I dropped within weeks. The problem wasn't motivation. It was friction.</p>
 <p>So on May 31, 2026, I built a web app that lives on my home screen: habits and food in one place, a saved food library, a Today screen and Trends.</p>
-<p><a href="https://tallyd.vercel.app/?demo=1" target="_blank" rel="noopener"><strong>Try the Tally demo</strong></a> (sample data, no sign-in, nothing is saved)</p>
+<p><a class="btn" href="https://tallyd.vercel.app/?demo=1" target="_blank" rel="noopener">Try the Tally demo</a> <span class="note">sample data, no sign-in, nothing is saved</span></p>
 <div class="compare">
 <div><strong>Before: Notion and Excel</strong><b>20 to 30 min</b><span>a day, my estimate</span><span>162 of 174 days logged</span></div>
 <div class="after"><strong>After: Tally</strong><b>3 to 8 min</b><span>a day, Screen Time average</span><span>194 of 194 days logged</span></div>
@@ -62,31 +65,27 @@ ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:12px 0;border-bo
 <h3>What I'm testing next</h3>
 <p>Weekends are my weak spot. Does seeing my week's numbers by Friday change my Saturday? I'll compare four weekends with it against the four before.</p>
 </section>
-<section>
+<section class="card">
 <h2>Also made: a family status page</h2>
 <p>A location-context page for my family, about 150 lines on Cloudflare Workers and KV. It drew more than 110,000 views and reached #1 on r/SideProject.</p>
 </section>
-<style>
-.job{display:grid;grid-template-columns:150px 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}.job time{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.job p{margin:0}
-@media (max-width:520px){.job{grid-template-columns:1fr}}
-</style>
-<section id="work">
+<section class="card" id="work">
 <h2>Work</h2>
 <div class="job"><time>Mar 2026 to now</time><p><strong>Data Scientist, Deutsche Bank.</strong> Models and rules for transaction monitoring on GCP.</p></div>
 <div class="job"><time>Jul 2023 to Mar 2026</time><p><strong>Data Scientist, SMBC Group.</strong> Surveillance models and ML pipelines on Azure and Databricks, including a fine-tuned Llama 3.1.</p></div>
 <div class="job"><time>Feb to May 2023</time><p><strong>Data Engineering Intern, Blade Urban Air Mobility.</strong> Anomaly detection and product dashboards.</p></div>
 <div class="job"><time>May to Aug 2022</time><p><strong>Cloud and ML Engineer, LOCOMeX.</strong> A document-reading pipeline on AWS Textract.</p></div>
 <div class="job"><time>Jun to Dec 2020</time><p><strong>Software Engineer, Anheuser-Busch InBev.</strong> Automation for financial transaction processing.</p></div>
-<p style="margin-top:18px">M.S. Computer Science, New York University. B.Tech Computer Science and Engineering, SRM University.</p>
+<p style="margin:16px 0 0">M.S. Computer Science, New York University. B.Tech Computer Science and Engineering, SRM University.</p>
 </section>
-<section id="contact">
+<section class="card" id="contact">
 <h2>Say hello</h2>
 <p>Off the clock I play badminton (smashes and long rallies are the best part) and take photographs.</p>
 <p><a href="mailto:srireadsnl@gmail.com">srireadsnl@gmail.com</a><br><a href="https://linkedin.com/in/sriharshtr">linkedin.com/in/sriharshtr</a><br><a href="https://github.com/sri-harsh">github.com/sri-harsh</a></p>
 </section>
 </main>
 <script>
-(function(){var s=document.getElementById('marks'),h='';for(var i=0;i<194;i++){var g=Math.floor(i/5),k=i%5,x=(g%13)*55+6,y=Math.floor(g/13)*46+6;h+=k<4?'<path d="M'+(x+k*9)+' '+y+'v30"/>':'<path d="M'+(x-5)+' '+(y+24)+'L'+(x+32)+' '+(y+6)+'"/>';}s.innerHTML='<g stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none">'+h+'</g>';})();
+(function(){var s=document.getElementById('marks'),h='',x=[6.2,11.5,16.8,22.1];for(var f=0;f<39;f++){var n=f<38?5:4;h+='<g transform="translate('+((f%13)*32)+' '+(Math.floor(f/13)*30)+')">';for(var k=0;k<Math.min(n,4);k++)h+='<path d="M'+x[k]+' 27.5V10.6l1.7-3.2 1.7 3.2V27.5z" style="fill:var(--accent);stroke:var(--mark-ink)" stroke-width=".6" stroke-linejoin="round"/>';if(n>4)h+='<path d="M5.8 27.7Q16.15 19.3 25.9 10.3" style="stroke:var(--mark-ink)" fill="none" stroke-width="1.2" stroke-linecap="round"/>';h+='</g>';}s.setAttribute('viewBox','0 4 416 86');s.innerHTML=h;})();
 </script>
 </body>
 </html>
