@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sri Harsha TR</title>
-<meta name="claude:search" content="Personal portfolio of Sri Harsha TR, a data scientist in New York interested in consumer health product work. It tells the story of Tally, a self-built habit and food tracker, with fence-shaped tally marks and a before and after comparison, styled like the app, then work history and contact links.">
+<meta name="description" content="Sri Harsha TR, a data scientist in New York interested in product work in consumer health and fitness. The story of Tally, a habit and food tracker I built for myself.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Plus+Jakarta+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap">
@@ -20,7 +20,14 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:24px 2px 8px}.brand{display:flex;align-items:center;gap:9px;font:800 23px var(--display);letter-spacing:-.02em}.brand svg{width:28px;height:28px}
 nav{display:flex;gap:6px}nav a{font:700 11px var(--body);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;color:var(--soft);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
-.hero{padding:40px 2px 24px}.hero h1{font-size:clamp(36px,8vw,58px)}.hero>p{font-size:18px;color:var(--soft)}
+.hero{padding:36px 2px 8px}.hero h1{font-size:clamp(36px,8vw,58px)}.hero>p{font-size:18px;color:var(--soft)}.hero>p strong{color:var(--ink)}
+.kicker{font:400 12px var(--mono);color:var(--soft);margin:0 0 10px;letter-spacing:.02em}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 6px}.ctas .btn{margin:0}.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}.stat b{display:block;font:800 clamp(22px,5vw,28px) var(--display);letter-spacing:-.02em;line-height:1.1}.stat span{display:block;font-size:12.5px;line-height:1.4;color:var(--soft);margin-top:4px}
+.lede{font-size:17px;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 8px}.shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);background:#F6F3EF}.shots figcaption{font-size:12.5px;line-height:1.4;color:var(--soft);margin-top:8px}.shots figcaption strong{color:var(--ink)}
+.step{display:grid;grid-template-columns:34px 1fr;gap:0 12px;padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}.step>.n{font:400 12px var(--mono);color:var(--accent-ink);padding-top:5px}.step h3{margin:0 0 8px}.step p:last-child,.step ul:last-child{margin-bottom:0}
+.vs{display:grid;grid-template-columns:auto 1fr 1fr;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:4px 0 14px;font-size:14px}.vs>div{padding:10px 12px;border-top:1px solid var(--line)}.vs>div:nth-child(-n+3){border-top:0}.vs .h{font:700 11px var(--body);text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}.vs .a{background:var(--accent-soft)}.vs .r{color:var(--soft);font-size:13px}.vs b{font:800 20px var(--display);letter-spacing:-.02em;display:block}.vs small{display:block;font:400 11px var(--mono);color:var(--soft)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:22px;margin-top:16px}
 #marks{display:block;width:100%;height:auto;margin-bottom:12px}.cap{font:400 12px/1.6 var(--mono);color:var(--soft);margin:0}
 h2{font-size:27px}h3{font-size:19px;margin-top:28px}
@@ -29,7 +36,8 @@ h2{font-size:27px}h3{font-size:19px;margin-top:28px}
 .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:11px 18px;margin-right:8px}.note{font-size:13px;color:var(--soft)}
 ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:12px 0;border-bottom:1px solid var(--line)}ul.plain li:last-child{border:0}
 .job{padding:12px 0;border-bottom:1px solid var(--line)}.job time{font:400 12px var(--mono);color:var(--soft)}.job p{margin:0}
-@media (max-width:520px){.compare{grid-template-columns:1fr}.card{padding:18px}}
+@media (max-width:620px){.shots{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.shots figure{scroll-snap-align:start}}
+@media (max-width:520px){.card{padding:18px}.stats{grid-template-columns:1fr}.stat{display:flex;align-items:baseline;gap:10px}.stat span{margin:0}.step{grid-template-columns:1fr}.step>.n{padding:0 0 2px}}
 </style>
 </head>
 <body>
@@ -37,33 +45,61 @@ ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:12px 0;border-bo
 <main>
 <header><span class="brand"><svg class="mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><g><path fill="var(--accent)" opacity=".9" d="M6.20 27.5V10.6L7.90 7.4L9.60 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M6.55 26.60L9.25 25.50"/><path d="M6.55 25.35L9.25 24.25"/><path d="M6.55 24.10L9.25 23.00"/><path d="M6.55 22.85L9.25 21.75"/><path d="M6.55 21.60L9.25 20.50"/><path d="M6.55 20.35L9.25 19.25"/><path d="M6.55 19.10L9.25 18.00"/><path d="M6.55 17.85L9.25 16.75"/><path d="M6.55 16.60L9.25 15.50"/><path d="M6.55 15.35L9.25 14.25"/><path d="M6.55 14.10L9.25 13.00"/><path d="M6.55 12.85L9.25 11.75"/><path d="M6.55 11.60L9.25 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M6.13 28.19L6.11 10.47L8.00 7.41L9.52 10.71L9.71 27.52L6.28 27.56"/><path d="M6.18 27.94L6.29 10.69L7.70 7.48L9.59 10.79L9.74 27.33L6.21 27.69"/></g></g><g><path fill="var(--accent)" opacity=".9" d="M11.50 27.5V10.6L13.20 7.4L14.90 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M11.85 26.60L14.55 25.50"/><path d="M11.85 25.35L14.55 24.25"/><path d="M11.85 24.10L14.55 23.00"/><path d="M11.85 22.85L14.55 21.75"/><path d="M11.85 21.60L14.55 20.50"/><path d="M11.85 20.35L14.55 19.25"/><path d="M11.85 19.10L14.55 18.00"/><path d="M11.85 17.85L14.55 16.75"/><path d="M11.85 16.60L14.55 15.50"/><path d="M11.85 15.35L14.55 14.25"/><path d="M11.85 14.10L14.55 13.00"/><path d="M11.85 12.85L14.55 11.75"/><path d="M11.85 11.60L14.55 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M11.78 28.03L11.69 10.78L13.14 7.33L15.05 10.52L14.74 27.41L11.47 27.41"/><path d="M11.45 28.10L11.67 10.40L13.10 7.43L14.90 10.56L14.76 27.68L11.30 27.44"/></g></g><g><path fill="var(--accent)" opacity=".9" d="M16.80 27.5V10.6L18.50 7.4L20.20 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M17.15 26.60L19.85 25.50"/><path d="M17.15 25.35L19.85 24.25"/><path d="M17.15 24.10L19.85 23.00"/><path d="M17.15 22.85L19.85 21.75"/><path d="M17.15 21.60L19.85 20.50"/><path d="M17.15 20.35L19.85 19.25"/><path d="M17.15 19.10L19.85 18.00"/><path d="M17.15 17.85L19.85 16.75"/><path d="M17.15 16.60L19.85 15.50"/><path d="M17.15 15.35L19.85 14.25"/><path d="M17.15 14.10L19.85 13.00"/><path d="M17.15 12.85L19.85 11.75"/><path d="M17.15 11.60L19.85 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M17.08 28.19L16.81 10.45L18.46 7.30L20.14 10.57L20.12 27.51L16.85 27.38"/><path d="M16.71 28.16L16.86 10.66L18.51 7.40L20.29 10.80L20.15 27.59L16.69 27.54"/></g></g><g><path fill="var(--accent)" opacity=".9" d="M22.10 27.5V10.6L23.80 7.4L25.50 10.6V27.5z"/><g stroke="color-mix(in srgb, var(--accent) 70%, black)" stroke-width="0.35" opacity=".55" stroke-linecap="round"><path d="M22.45 26.60L25.15 25.50"/><path d="M22.45 25.35L25.15 24.25"/><path d="M22.45 24.10L25.15 23.00"/><path d="M22.45 22.85L25.15 21.75"/><path d="M22.45 21.60L25.15 20.50"/><path d="M22.45 20.35L25.15 19.25"/><path d="M22.45 19.10L25.15 18.00"/><path d="M22.45 17.85L25.15 16.75"/><path d="M22.45 16.60L25.15 15.50"/><path d="M22.45 15.35L25.15 14.25"/><path d="M22.45 14.10L25.15 13.00"/><path d="M22.45 12.85L25.15 11.75"/><path d="M22.45 11.60L25.15 10.50"/></g><g fill="none" stroke="var(--mark-ink)" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><path d="M22.09 27.95L22.23 10.77L23.62 7.54L25.31 10.56L25.34 27.31L22.32 27.37"/><path d="M21.81 27.98L22.14 10.44L23.99 7.57L25.68 10.77L25.68 27.62L22.00 27.28"/></g></g><g fill="none" stroke="var(--mark-ink)" stroke-linecap="round"><path d="M5.80 27.70Q16.15 19.30 25.90 10.30" stroke-width="0.6" opacity=".9"/><path d="M6.40 27.20Q15.65 18.75 25.40 10.85" stroke-width="0.4" opacity=".6"/></g></svg>Sri Harsha TR</span><nav><a href="#tally">Tally</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
 <section class="hero">
+<p class="kicker">Data scientist in New York · interested in product work in consumer health and fitness</p>
 <h1>I build small tools for problems I actually have.</h1>
-<p>I'm a data scientist in New York, interested in product work in consumer health and fitness.</p>
-<div class="card"><svg id="marks" viewBox="0 0 720 132" role="img" aria-label="194 tally marks, one for each day logged"></svg>
-<p class="cap">One mark per day: I logged 194 of 194 days in Tally, June 1 to December 11, 2026. Travel days are rough estimates.</p></div>
+<p>The main one is <strong>Tally</strong>, a habit and food tracker I built for myself in 2026 and have logged in every day since. It started with an ACL rehab. This page is the story of it: what was wrong, what I built, what changed, and what didn't.</p>
+<div class="ctas"><a class="btn" href="https://tallyd.vercel.app/?demo=1" target="_blank" rel="noopener">Try the Tally demo</a><a class="btn ghost" href="#tally">Read the story</a></div>
+<p class="note">The demo opens with a short guided tour. Sample data, no sign-in, nothing is saved.</p>
+<div class="stats">
+<div class="stat"><b>194 / 194</b><span>days logged, June 1 to Dec 11</span></div>
+<div class="stat"><b>3 to 8 min</b><span>a day to log, down from 20 to 30</span></div>
+<div class="stat"><b>1 user</b><span>me. I built it for myself.</span></div>
+</div>
 </section>
 <section class="card" id="tally">
-<h2>Tally: getting daily tracking out of the way</h2>
-<p>I wanted to get healthier, but keeping track wore me down. Habits went into Notion, then my food went into Excel again for macros, in slow apps that didn't work offline. Excel alone I dropped within weeks. The problem wasn't motivation. It was friction.</p>
-<p>So on May 31, 2026, I built a web app that lives on my home screen: habits and food in one place, a saved food library, a Today screen and Trends.</p>
-<p><a class="btn" href="https://tallyd.vercel.app/?demo=1" target="_blank" rel="noopener">Try the Tally demo</a> <span class="note">sample data, no sign-in, nothing is saved</span></p>
-<div class="compare">
-<div><strong>Before: Notion and Excel</strong><b>20 to 30 min</b><span>a day, my estimate</span><span>162 of 174 days logged</span></div>
-<div class="after"><strong>After: Tally</strong><b>3 to 8 min</b><span>a day, Screen Time average</span><span>194 of 194 days logged</span></div>
+<h2>Tally</h2>
+<p class="lede">A web app on my phone's home screen for habits, food, drinks and water, all in one place. It replaced a Notion page and an Excel sheet.</p>
+<div class="shots">
+<figure><img src="shot-today.jpg" width="780" height="1560" loading="lazy" alt="Tally's Today screen: rings for calories, protein, sugar and fibre, a food box with AI describe and photo buttons, a weekly drinks gauge, and water."><figcaption><strong>Today.</strong> Log a food by typing, tapping a saved one, or snapping a photo.</figcaption></figure>
+<figure><img src="shot-gain.jpg" width="780" height="1560" loading="lazy" alt="Tally's Gain view: each habit against last month, the 3 months before, and the start, as green or grey chips."><figcaption><strong>Gain.</strong> Each habit against my own past. Green is better.</figcaption></figure>
+<figure><img src="shot-gap.jpg" width="780" height="1560" loading="lazy" alt="Tally's Gap view: each habit this month against its goal, marked on track, over, or to go."><figcaption><strong>Gap.</strong> Each habit against its goal this month.</figcaption></figure>
 </div>
-<h3>Decisions I made</h3>
+<p class="note">Screenshots from the demo, with sample data.</p>
+
+<div class="step"><span class="n">01</span><div><h3>The problem</h3>
+<p>I was rehabbing an ACL and needed to lose weight. The plan worked: from December to May I lost about 13 lbs. Keeping track of it is what wore me down.</p>
+<p>Excel came first, and I dropped it within weeks. Then Notion: a table that grew formulas and a 🐷 for every day over my calories. It loaded slowly and didn't work offline, and it still couldn't do macros, so every evening I updated Notion and then typed my food into Excel again. I logged 162 of 174 days, but each one was a chore.</p>
+<p>The problem wasn't motivation. It was friction.</p></div></div>
+
+<div class="step"><span class="n">02</span><div><h3>What I built</h3>
+<p>On May 31, 2026, I built a web app that lives on my home screen: habits and food in one place, a saved food library, a Today screen and Trends.</p>
+<p>Built with JavaScript, Supabase and Gemini. It works offline and syncs when back online.</p></div></div>
+
+<div class="step"><span class="n">03</span><div><h3>What changed</h3>
+<div class="vs">
+<div class="h"></div><div class="h">Before<br>Notion and Excel</div><div class="h a">After<br>Tally</div>
+<div class="r">Time a day</div><div><b>20 to 30 min</b><small>my estimate</small></div><div class="a"><b>3 to 8 min</b><small>Screen Time average</small></div>
+<div class="r">Days logged</div><div><b>162 of 174</b></div><div class="a"><b>194 of 194</b></div>
+</div>
+<svg id="marks" viewBox="0 0 720 132" role="img" aria-label="194 tally marks, one for each day logged"></svg>
+<p class="cap">Every mark is a day I logged in Tally, counted in fives like on paper. Travel days are rough estimates.</p></div></div>
+
+<div class="step"><span class="n">04</span><div><h3>Decisions I made</h3>
 <ul class="plain">
 <li><strong>Tag vegetables instead of ticking them.</strong> Logging a tagged food ticks the habit, so there is no second tap.</li>
 <li><strong>Keep goals in one place.</strong> Two places means two answers.</li>
 <li><strong>Stop averages at yesterday.</strong> A half-finished day drags them down.</li>
 <li><strong>Cut what goes unused.</strong> I deleted a reminders page and postponed new habits.</li>
-</ul>
-<h3>What didn't work</h3>
-<p>Easier tracking did not, on its own, get me to my health goal. A friends feature went unused. When I merged two goal settings, my water goal silently jumped from 2 to 3.5 L; I should have shown the conflict first. Tally has one user, me.</p>
-<h3>Under the hood</h3>
-<p>I moved 162 days (2,006 values) out of Notion without an export, and flagged the 30 values I couldn't recover instead of guessing them. I also fixed three metric definitions that were misreporting my progress. Built with JavaScript, Supabase and Gemini.</p>
-<h3>What I'm testing next</h3>
-<p>Weekends are my weak spot. Does seeing my week's numbers by Friday change my Saturday? I'll compare four weekends with it against the four before.</p>
+</ul></div></div>
+
+<div class="step"><span class="n">05</span><div><h3>What didn't work</h3>
+<p>Easier tracking did not, on its own, get me to my health goal. After a job change and a two-hour daily commute, my weight crept back up by about 2 kg, even though I kept logging every day. A friends feature went unused. And when I merged two goal settings, my water goal silently jumped from 2 to 3.5 L; I should have shown the conflict first. Tally has one user, me.</p></div></div>
+
+<div class="step"><span class="n">06</span><div><h3>Under the hood</h3>
+<p>I moved 162 days (2,006 values) out of Notion without an export, and flagged the 30 values I couldn't recover instead of guessing them. I also fixed three metric definitions that were misreporting my progress.</p></div></div>
+
+<div class="step"><span class="n">07</span><div><h3>What I'm testing next</h3>
+<p>Weekends are my weak spot. Does seeing my week's numbers by Friday change my Saturday? I'll compare four weekends with it against the four before.</p></div></div>
 </section>
 <section class="card">
 <h2>Also made: a family status page</h2>
